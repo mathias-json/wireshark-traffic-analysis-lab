@@ -18,7 +18,7 @@ _This cyber security project is going to create a local packet-capture lab envir
 
 _The first tasks here for me is to see how a dns resolution behaves in comparison to a failed lookup; I opened PowerShell to begin with:_
 
-> nslookup example.com
+> nslookup example.com\
 > nslookup exampledoesnotexist.com
 
 _From the Wireshark, we are recording the network’s dns server response to our request for both these sites._

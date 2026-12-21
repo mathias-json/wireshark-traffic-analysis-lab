@@ -21,7 +21,7 @@ _The first tasks here for me is to see how a dns resolution behaves in compariso
 > nslookup example.com\
 > nslookup exampledoesnotexist.com
 
-_From the Wireshark, we are recording the network’s dns server response to our request for both these sites._
+_From the Wireshark, I amrecording the network’s dns server response to our request for both these sites._
 
 _After the query, the ‘example.com’ returns an answer from the AAAA record for the ipv6 address of the site; it shows my computer’s source address within the private network and sends this request to the dns server at the destination address, and the vice versa changes between the source and the destination for me to get a response back through the CLI; what I also notice along the source and destination are the ports 53 and a dynamic port used for a return._
 
